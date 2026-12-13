@@ -33,7 +33,7 @@ Publish the website in the given URL.
 
 ## PROGRAM :
 math.html
-"""
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -94,7 +94,7 @@ h1 {
 </div>
 </body>
 </html>
-"""
+```
 
 views.py
 ```
